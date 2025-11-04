@@ -135,7 +135,7 @@ int main(void)
       adc_value = ADC_ReadAverage(5);
       last_time = HAL_GetTick();
 
-      if (adc_value <= 500) /* In the evening*/
+      if (adc_value <= 500) /* In the evening */
       {
         HAL_GPIO_WritePin(GPIOC, GPIO_PIN_15, GPIO_PIN_SET);
       }
